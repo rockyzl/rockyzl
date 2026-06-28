@@ -4,7 +4,7 @@ I build AI systems for scientific and knowledge-intensive work.
 
 My background combines 14+ years of battery-materials research at Argonne National Laboratory, production data science, and recent AI/ML engineering work on agentic workflows, RAG, evaluation, observability, and MLOps.
 
-[Portfolio](https://rockyzl.github.io/lu-zhang-site/) · [LinkedIn](https://www.linkedin.com/in/lu-zhang-argonne/) · [Google Scholar](https://scholar.google.com/citations?user=Wx7oSUwAAAAJ&hl=en)
+[Portfolio](https://sciencesloop.com) · [LinkedIn](https://www.linkedin.com/in/lu-zhang-argonne/) · [Google Scholar](https://scholar.google.com/citations?user=Wx7oSUwAAAAJ&hl=en)
 
 ## Current Focus
 
@@ -22,7 +22,7 @@ Structured personal research and AI portfolio built with Astro and data-driven J
 
 It connects publications, patents, talks, collaborators, AI projects, and career narrative into one searchable public profile.
 
-Live: [rockyzl.github.io/lu-zhang-site](https://rockyzl.github.io/lu-zhang-site/)
+Live: [sciencesloop.com](https://sciencesloop.com)
 
 ### RFB Formulation Agent
 
