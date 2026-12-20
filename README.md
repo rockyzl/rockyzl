@@ -4,7 +4,7 @@ I build AI systems for scientific and knowledge-intensive work.
 
 My background combines 14+ years of battery-materials research at Argonne National Laboratory, production data science, and recent AI/ML engineering work on agentic workflows, RAG, evaluation, observability, and MLOps.
 
-[Portfolio](https://sciencesloop.com) · [LinkedIn](https://www.linkedin.com/in/lu-zhang-argonne/) · [Google Scholar](https://scholar.google.com/citations?user=Wx7oSUwAAAAJ&hl=en)
+[Personal website (sciencesloop.com)](https://sciencesloop.com/) · [LinkedIn](https://www.linkedin.com/in/lu-zhang-argonne/) · [Google Scholar](https://scholar.google.com/citations?user=Wx7oSUwAAAAJ&hl=en)
 
 ## Current Focus
 
@@ -16,13 +16,17 @@ My background combines 14+ years of battery-materials research at Argonne Nation
 
 ## Featured Work
 
+### SEM Defect Hunt · MicHack 3 hackathon
+
+We built an agent to guide defect measurements on a virtual scanning electron microscope, and our team SciencesLoop placed third in SEM Defect Hunt with 8,843.95 points.
+
+[SEM Defect Hunt code](https://github.com/rockyzl/sem-defect-hunt) · [Competition submission](https://github.com/rockyzl/sem-defect-hunt/tree/submission)
+
 ### AI for Science Portfolio
 
 Structured personal research and AI portfolio built with Astro and data-driven JSON records.
 
 It connects publications, patents, talks, collaborators, AI projects, and career narrative into one searchable public profile.
-
-Live: [sciencesloop.com](https://sciencesloop.com)
 
 ### RFB Formulation Agent
 
